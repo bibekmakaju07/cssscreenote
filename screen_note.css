@@ -133,6 +133,8 @@ a {
     border-radius: 8px;
 }
 .icon-color-green svg,
-.icon-color-green button {
+.icon-color-green button,
+.icon-color-green a[data-f1-button] {
     --cs-accent: #2C9646;
+    color: var(--cs-accent);
 }
