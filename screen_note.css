@@ -132,3 +132,7 @@ a {
     background: #D1D1D1;
     border-radius: 8px;
 }
+.icon-color-green svg,
+.icon-color-green button {
+    --cs-accent: #16a34a;
+}
