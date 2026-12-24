@@ -147,3 +147,6 @@ a {
     --cs-accent: #D83631;
     color: var(--cs-accent);
 }
+:root {
+    --content-bg: #000;
+}
